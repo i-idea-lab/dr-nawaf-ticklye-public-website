@@ -1,0 +1,71 @@
+# Dr Nawaf's Dental Clinic — Public Website
+
+Static multi-page website for **Dr Nawaf's Dental Clinic** (Mahim West, Mumbai), deployed via **GitHub Pages** from the `main` branch.
+
+- **Repository:** `https://github.com/i-idea-lab/dr-nawaf-ticklye-public-website.git`
+- **Live Site:** `https://i-idea-lab.github.io/dr-nawaf-ticklye-public-website/`
+
+---
+
+## Tech Stack & Local Setup
+
+- **Plain HTML5, CSS3, and Vanilla JavaScript** — no framework, no bundler, no `npm install`, and no `.env` file required.
+- **External CDNs:**
+  - Google Fonts (`Plus Jakarta Sans`)
+  - Font Awesome `6.4.0`
+  - GSAP `3.12.2` (and `ScrollTrigger` on `index.html`)
+
+### Setup on a New Machine
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/i-idea-lab/dr-nawaf-ticklye-public-website.git
+   ```
+2. Open the cloned folder as your active workspace/project in Antigravity (or any editor).
+3. Preview locally by opening `index.html` in a browser (or using a local static server).
+4. Commit and push changes to `main` — GitHub Pages automatically rebuilds in ~1–2 minutes.
+
+---
+
+## Project Structure
+
+| File | Purpose |
+| :--- | :--- |
+| `index.html` | Homepage: Hero banner with GSAP drifting interactive tooth, About summary, 360° Smile Defense Standard (ScrollTrigger), static Google Reviews, and quick contact banner |
+| `about.html` | Meet Dr. Nawaf (BDS), clinical philosophy, **9 Key Areas of Expertise**, and Core Clinical Commitments |
+| `services.html` | Detailed cards for all **9 dental services** (kept in sync with `about.html` expertise items) |
+| `gallery.html` | Interactive Before & After comparison sliders + 6 clinic photo gallery categories with carousel lightbox |
+| `faqs.html` | 7 FAQ accordion items |
+| `contact.html` | Clinic working hours, emergency helpline, address/landmarks, Google Maps embed, prefilled WhatsApp button, and WhatsApp inquiry form |
+| `appointment.html` | Appointment booking form with past-date validation and direct WhatsApp request submission |
+| `style.css` | Shared stylesheet for all 7 pages |
+| `script.js` | Shared JavaScript: mobile nav toggle, GSAP animations, before/after slider, FAQ accordion, gallery lightbox, date validation, and WhatsApp form handlers |
+
+---
+
+## Clinic Details
+
+- **Clinic Name:** Dr Nawaf's Dental Clinic
+- **Address:** 24, Gopal Bhavan, next to Jain Mandir, next to MediCheck, Kapad Bazar, Mahim West, Mumbai, Maharashtra 400016
+- **Nearby Landmarks:** 2 mins walk from Shitla Devi Metro Station (Aqua Line); 5 mins walk from Mahim Railway Station (West)
+- **Phone / WhatsApp:** `+91 8108736216`
+- **Email:** `drnawafvazir28@gmail.com`
+- **Working Hours:** Wednesday – Monday: `11:00 AM – 3:00 PM` & `5:00 PM – 10:00 PM` | Tuesdays: `Closed`
+- **Google Maps:** `https://maps.app.goo.gl/RA8Sdu5gH7FVzo4n6`
+
+---
+
+## Key Implementation Notes & Conventions
+
+- **Navigation Sync:** All 7 HTML pages share the same navbar and footer structure (`Home`, `Meet Dr. Nawaf`, `Services`, `Photo Gallery`, `FAQs`, `Contact Us`, `Book an Appointment`). Keep them in sync if nav items change.
+- **Forms & WhatsApp Integration:** Both `contact.html` and `appointment.html` forms store submissions in `localStorage` and immediately open `https://wa.me/918108736216?text=...` in a new tab using `\u{...}` Unicode escape sequences for emojis so encoding is never corrupted.
+- **Formspree (Parked):** Server-side email/form submission via Formspree was discussed and intentionally parked for a later phase.
+- **Google Reviews:** Uses static HTML on `index.html` with real pasted patient reviews rather than a third-party widget.
+- **Hero Interactive Tooth:** Background tooth (`#bgDriftingTooth`) starts at center-right and orbits the hero perimeter; `.hero-content` uses `pointer-events: none` (with `pointer-events: auto` on buttons/links/cards) so clicks pass through empty/text areas to trigger the horizontal 360° `rotationY` spin and aura burst.
+
+---
+
+## Pending / Future Items
+
+- Replace the placeholder Font Awesome tooth logo with the official clinic logo when ready.
+- Replace placeholder Unsplash stock photos (including the doctor profile photo on `about.html` and gallery images) with real clinic photos. *(Note: `Nawaf Profile Pic.jpeg` was left untracked on the previous machine and not committed to Git.)*
+- Optional: Add Formspree backend submission alongside WhatsApp, or a floating sticky WhatsApp/Call button across all pages.
