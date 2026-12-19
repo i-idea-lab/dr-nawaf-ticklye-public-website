@@ -64,8 +64,24 @@ Static multi-page website for **Dr Nawaf's Dental Clinic** (Mahim West, Mumbai),
 
 ---
 
-## Pending / Future Items
+## Pre-Go-Live Checklist
 
-- Replace the placeholder Font Awesome tooth logo with the official clinic logo when ready.
-- Replace placeholder Unsplash stock photos (including the doctor profile photo on `about.html` and gallery images) with real clinic photos. *(Note: `Nawaf Profile Pic.jpeg` was left untracked on the previous machine and not committed to Git.)*
-- Optional: Add Formspree backend submission alongside WhatsApp, or a floating sticky WhatsApp/Call button across all pages.
+### 1. Branding & Media Assets
+- [ ] Replace the placeholder Font Awesome tooth logo with the official clinic logo across all 7 HTML pages.
+- [ ] Replace placeholder Unsplash stock photos (including the doctor profile photo on `about.html` and gallery/before-after images) with real clinic photos. *(Note: `Nawaf Profile Pic.jpeg` is in the local folder, untracked in Git.)*
+
+### 2. Technical SEO (Once Final Production Domain Is Confirmed)
+- [ ] Add unique `<meta name="description">` tags on all 7 HTML pages.
+- [ ] Add `<link rel="canonical" href="...">` tags on all 7 HTML pages pointing to the final domain.
+- [ ] Add Open Graph (`og:*`) and Twitter Card (`twitter:*`) meta tags for clean social/WhatsApp link previews.
+- [ ] Create and add `sitemap.xml` and `robots.txt` at the project root.
+
+### 3. AEO & GEO (Answer Engine & Generative Engine Optimization)
+- [ ] Add `Dentist` / `MedicalClinic` / `LocalBusiness` JSON-LD Schema.org structured data (address, coordinates/Maps URL, opening hours, phone, services).
+- [ ] Add `FAQPage` JSON-LD Schema.org structured data on `faqs.html`.
+- [ ] Add `Person` / practitioner JSON-LD Schema.org structured data for Dr. Nawaf on `about.html`.
+- [ ] Optional: Add `llms.txt` at the root for AI search crawlers.
+
+### 4. Optional & Launch Verification
+- [ ] Optional: Add Formspree backend submission alongside WhatsApp, or a floating sticky WhatsApp/Call button across all pages.
+- [ ] Submit `sitemap.xml` to Google Search Console and verify link consistency with the clinic's Google Business Profile.
