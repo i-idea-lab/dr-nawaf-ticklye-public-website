@@ -45,11 +45,11 @@ Static multi-page website for **Dr Nawaf's Dental Clinic** (Mahim West, Mumbai),
 ## Clinic Details
 
 - **Clinic Name:** Dr Nawaf's Dental Clinic
-- **Address:** 24, Gopal Bhavan, next to Jain Mandir, next to MediCheck, Kapad Bazar, Mahim West, Mumbai, Maharashtra 400016
-- **Nearby Landmarks:** 2 mins walk from Shitla Devi Metro Station (Aqua Line); 5 mins walk from Mahim Railway Station (West)
+- **Address:** Dr. Nawaf’s Dental Clinic, 1st floor, Royal Heights, Above Proheal Medical Centre, Opposite Mumtaz Mahal, Wanjawadi, Mahim West, Mumbai, 400016
+- **Nearby Landmarks:** 2 mins walk from Shitla Devi Metro Station (Aqua Line); Opposite Mumtaz Mahal, Wanjawadi; 5 mins walk from Mahim Railway Station (West)
 - **Phone / WhatsApp:** `+91 8108736216`
 - **Email:** `drnawafvazir28@gmail.com`
-- **Working Hours:** Wednesday – Monday: `11:00 AM – 3:00 PM` & `5:00 PM – 10:00 PM` | Tuesdays: `Closed`
+- **Working Hours:** Wednesday – Monday: `4:00 PM – 11:00 PM` | Tuesdays: `Closed`
 - **Google Maps:** `https://maps.app.goo.gl/RA8Sdu5gH7FVzo4n6`
 
 ---
