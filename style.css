@@ -2241,23 +2241,23 @@ a {
 }
 
 .footer-social a {
-    width: 38px;
-    height: 38px;
+    width: 44px;
+    height: 44px;
     border-radius: 10px;
-    background: #1e293b;
-    border: 1px solid #334155;
-    color: #cbd5e1;
+    background: rgba(56, 189, 248, 0.12);
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    color: #38bdf8;
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    font-size: 1.15rem;
+    font-size: 1.45rem;
     transition: all 0.25s ease;
 }
 
 .footer-social a:hover {
-    color: #38bdf8;
+    color: #ffffff;
     border-color: #38bdf8;
-    background: rgba(56, 189, 248, 0.1);
+    background: #0284c7;
     transform: translateY(-2px);
 }
 
