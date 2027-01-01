@@ -113,6 +113,12 @@ a {
     flex-shrink: 0;
 }
 
+.brand-logo-img.small {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+}
+
 .brand-text {
     display: flex;
     flex-direction: column;
