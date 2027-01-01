@@ -340,7 +340,7 @@ document.addEventListener("DOMContentLoaded", () => {
             desc: "Hospital-grade sterilization protocols following international hygiene guidelines.",
             images: [
                 {
-                    url: "https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&w=1200&q=80",
+                    url: "images/gallery/Dental%20autoclave%20for%20sterilization.jpeg",
                     caption: "Autoclave Equipment For 100% Sterilization"
                 }
             ]
