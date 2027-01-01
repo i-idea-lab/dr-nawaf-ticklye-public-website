@@ -321,81 +321,27 @@ document.addEventListener("DOMContentLoaded", () => {
                 },
                 {
                     url: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&q=80",
-                    caption: "Comfortable Air-Conditioned Patient Seating"
-                },
-                {
-                    url: "https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1200&q=80",
-                    caption: "Modern Architectural Clinic Ambience"
-                },
-                {
-                    url: "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=1200&q=80",
-                    caption: "Consultation & Refreshment Zone"
+                    caption: "Comfortable Patient Seating"
                 }
             ]
         },
         "operatory": {
-            title: "Ergonomic Treatment Suites",
-            desc: "Fully equipped dental operatory with computerized delivery systems.",
+            title: "Instant Digital Dental X-Ray",
+            desc: "Low Radiation HD Digital Radiography",
             images: [
                 {
                     url: "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1200&q=80",
-                    caption: "Main Operatory Chair with Overhead Surgical Illumination"
-                },
-                {
-                    url: "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1200&q=80",
-                    caption: "Dr. Nawaf's Clinical Examination Setup"
-                },
-                {
-                    url: "https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=1200&q=80",
-                    caption: "Ergonomic Patient Chair for Maximum Comfort"
-                },
-                {
-                    url: "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&q=80",
-                    caption: "Intraoral Monitor & Chairside Treatment View"
+                    caption: "Low Radiation HD Digital Radiography"
                 }
             ]
         },
         "sterilization": {
-            title: "Multi-Stage Sterilization Hub",
+            title: "Sterilization Hub",
             desc: "Hospital-grade sterilization protocols following international hygiene guidelines.",
             images: [
                 {
                     url: "https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&w=1200&q=80",
-                    caption: "Class-B Vacuum Autoclave Equipment"
-                },
-                {
-                    url: "https://images.unsplash.com/photo-1583912267670-6575ad472688?auto=format&fit=crop&w=1200&q=80",
-                    caption: "Ultrasonic Cleaning Bath & Disinfection Basin"
-                },
-                {
-                    url: "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=1200&q=80",
-                    caption: "Vacuum Sealed Pouched Instruments Ready for Use"
-                },
-                {
-                    url: "https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1200&q=80",
-                    caption: "Daily UV Surface Disinfection System"
-                }
-            ]
-        },
-        "radiography": {
-            title: "Digital Radiography & RVG",
-            desc: "Instant high-definition dental X-rays with minimal radiation exposure.",
-            images: [
-                {
-                    url: "https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1200&q=80",
-                    caption: "High-Definition Digital RVG Sensor Setup"
-                },
-                {
-                    url: "https://images.unsplash.com/photo-1530497610245-94d3c16cda28?auto=format&fit=crop&w=1200&q=80",
-                    caption: "Chairside Digital Radiograph Review"
-                },
-                {
-                    url: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80",
-                    caption: "Digital OPG & Panoramic Examination"
-                },
-                {
-                    url: "https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&w=1200&q=80",
-                    caption: "Computerized Treatment Simulation Screen"
+                    caption: "Autoclave Equipment For 100% Sterilization"
                 }
             ]
         },
@@ -405,19 +351,11 @@ document.addEventListener("DOMContentLoaded", () => {
             images: [
                 {
                     url: "https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1200&q=80",
-                    caption: "Complete Smile Makeover & Enamel Polishing"
+                    caption: "Ultra-thin custom veneers to enhance tooth shape, shade, and smile symmetry."
                 },
                 {
                     url: "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1200&q=80",
-                    caption: "Precision Shade Matching for Natural Teeth"
-                },
-                {
-                    url: "https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=1200&q=80",
-                    caption: "Diastema Closure & Porcelain Veneer Application"
-                },
-                {
-                    url: "https://images.unsplash.com/photo-1629909615184-74f495363b67?auto=format&fit=crop&w=1200&q=80",
-                    caption: "Post-Whitening Radiant Smile Result"
+                    caption: "Complete upper and lower arch restoration rebuilding bite function and aesthetics."
                 }
             ]
         },
@@ -426,20 +364,24 @@ document.addEventListener("DOMContentLoaded", () => {
             desc: "Rotary endodontic motors, apex locators, and ultrasonic instruments.",
             images: [
                 {
-                    url: "https://images.unsplash.com/photo-1583912267670-6575ad472688?auto=format&fit=crop&w=1200&q=80",
-                    caption: "Rotary Endodontic Motor & Root Canal Files"
+                    url: "images/gallery/dental%20implant%20motor%20system.jpeg",
+                    caption: "Dental Implant Motor System"
                 },
                 {
-                    url: "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=1200&q=80",
-                    caption: "Ultrasonic Scaler & Periodontal Tips"
+                    url: "images/gallery/apex%20locator.jpeg",
+                    caption: "Apex Locator"
                 },
                 {
-                    url: "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&q=80",
-                    caption: "Dental Implant Surgical Torque Driver"
+                    url: "images/gallery/Endodontic%20ultrasonic%20activator%20along%20with%20various%20tips.jpeg",
+                    caption: "Endodontic Ultrasonic Activator Along with Various Tips"
                 },
                 {
-                    url: "https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&w=1200&q=80",
-                    caption: "Curing Light & Aesthetic Composite Kit"
+                    url: "images/gallery/rotary%20endodontic%20machine%20and%20files.jpeg",
+                    caption: "Rotary Endodontic Machine and Files"
+                },
+                {
+                    url: "images/gallery/curing%20light%20and%20composite%20set%20with%20shade%20guide.jpeg",
+                    caption: "Curing Light and Composite Set with Shade Guide"
                 }
             ]
         }
