@@ -469,7 +469,7 @@
                 <!-- Gallery Item 4 -->
                 <div class="gallery-card" data-category="cosmetic" role="button" tabindex="0">
                     <div class="gallery-thumbnail">
-                        <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=600&q=80" alt="Cosmetic Smile Transformations" loading="lazy">
+                        <img src="images/gallery/Dental%20veneers%20after.jpeg" alt="Cosmetic Smile Transformations" loading="lazy">
                         <div class="gallery-badge"><i class="fa-solid fa-images"></i> 2 Photos</div>
                         <div class="gallery-overlay">
                             <i class="fa-solid fa-magnifying-glass-plus"></i>
@@ -522,6 +522,16 @@
                 
                 <div class="carousel-slide-content">
                     <img id="carouselImg" src="" alt="Gallery Image">
+                    <div class="ba-comparison carousel-ba-comparison" id="carouselBaComparison" style="display: none;">
+                        <img id="carouselBaAfter" src="" alt="After Treatment" class="ba-img-after">
+                        <div class="ba-overlay-before" id="carouselBaOverlay">
+                            <img id="carouselBaBefore" src="" alt="Before Treatment" class="ba-img-before">
+                        </div>
+                        <span class="ba-label label-before">Before</span>
+                        <span class="ba-label label-after">After</span>
+                        <input type="range" min="0" max="100" value="50" class="ba-range-input" id="carouselBaRange" aria-label="Compare Before and After">
+                        <div class="ba-handle" id="carouselBaHandle"><i class="fa-solid fa-arrows-left-right"></i></div>
+                    </div>
                 </div>
 
                 <button class="carousel-nav-btn next" id="carouselNext" aria-label="Next Photo">

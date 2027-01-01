@@ -350,11 +350,13 @@ document.addEventListener("DOMContentLoaded", () => {
             desc: "Aesthetic porcelain veneers, composite bonding, and teeth whitening results.",
             images: [
                 {
-                    url: "https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1200&q=80",
+                    beforeUrl: "images/gallery/Dental%20veneers%20before.jpeg",
+                    afterUrl: "images/gallery/Dental%20veneers%20after.jpeg",
                     caption: "Ultra-thin custom veneers to enhance tooth shape, shade, and smile symmetry."
                 },
                 {
-                    url: "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1200&q=80",
+                    beforeUrl: "images/gallery/Full%20mouth%20rehabilitation%20before.jpeg",
+                    afterUrl: "images/gallery/Full%20mouth%20rehabilitation%20after.jpeg",
                     caption: "Complete upper and lower arch restoration rebuilding bite function and aesthetics."
                 }
             ]
@@ -389,6 +391,12 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const carouselModal = document.getElementById("carouselModal");
     const carouselImg = document.getElementById("carouselImg");
+    const carouselBaComparison = document.getElementById("carouselBaComparison");
+    const carouselBaAfter = document.getElementById("carouselBaAfter");
+    const carouselBaBefore = document.getElementById("carouselBaBefore");
+    const carouselBaOverlay = document.getElementById("carouselBaOverlay");
+    const carouselBaHandle = document.getElementById("carouselBaHandle");
+    const carouselBaRange = document.getElementById("carouselBaRange");
     const carouselCaption = document.getElementById("carouselCaption");
     const carouselTitle = document.getElementById("carouselTitle");
     const carouselCounter = document.getElementById("carouselCounter");
@@ -400,6 +408,25 @@ document.addEventListener("DOMContentLoaded", () => {
     let currentCategory = null;
     let currentSlideIndex = 0;
 
+    function updateModalBaSlider(val) {
+        if (carouselBaOverlay) carouselBaOverlay.style.width = `${val}%`;
+        if (carouselBaHandle) carouselBaHandle.style.left = `${val}%`;
+        if (carouselBaBefore && carouselBaComparison && carouselBaComparison.offsetWidth > 0) {
+            carouselBaBefore.style.width = `${carouselBaComparison.offsetWidth}px`;
+        }
+    }
+
+    if (carouselBaRange) {
+        carouselBaRange.addEventListener("input", (e) => {
+            updateModalBaSlider(e.target.value);
+        });
+        window.addEventListener("resize", () => {
+            if (carouselModal && carouselModal.classList.contains("open") && carouselBaComparison && carouselBaComparison.style.display !== "none") {
+                updateModalBaSlider(carouselBaRange.value || 50);
+            }
+        });
+    }
+
     function renderSlide(index) {
         if (!currentCategory || !galleryData[currentCategory]) return;
         const items = galleryData[currentCategory].images;
@@ -409,15 +436,38 @@ document.addEventListener("DOMContentLoaded", () => {
         else currentSlideIndex = index;
 
         const currentItem = items[currentSlideIndex];
+        const isBeforeAfter = Boolean(currentItem.beforeUrl && currentItem.afterUrl);
 
-        if (typeof gsap !== "undefined" && carouselImg) {
-            gsap.fromTo(carouselImg, { opacity: 0.4, scale: 0.98 }, { opacity: 1, scale: 1, duration: 0.3 });
+        if (isBeforeAfter && carouselBaComparison) {
+            if (carouselImg) carouselImg.style.display = "none";
+            carouselBaComparison.style.display = "block";
+            if (carouselBaAfter) {
+                carouselBaAfter.src = currentItem.afterUrl;
+                carouselBaAfter.alt = `After - ${currentItem.caption}`;
+            }
+            if (carouselBaBefore) {
+                carouselBaBefore.src = currentItem.beforeUrl;
+                carouselBaBefore.alt = `Before - ${currentItem.caption}`;
+            }
+            if (carouselBaRange) carouselBaRange.value = 50;
+            updateModalBaSlider(50);
+            requestAnimationFrame(() => updateModalBaSlider(50));
+
+            if (typeof gsap !== "undefined") {
+                gsap.fromTo(carouselBaComparison, { opacity: 0.4, scale: 0.98 }, { opacity: 1, scale: 1, duration: 0.3 });
+            }
+        } else {
+            if (carouselBaComparison) carouselBaComparison.style.display = "none";
+            if (carouselImg) {
+                carouselImg.style.display = "block";
+                carouselImg.src = currentItem.url;
+                carouselImg.alt = currentItem.caption;
+                if (typeof gsap !== "undefined") {
+                    gsap.fromTo(carouselImg, { opacity: 0.4, scale: 0.98 }, { opacity: 1, scale: 1, duration: 0.3 });
+                }
+            }
         }
 
-        if (carouselImg) {
-            carouselImg.src = currentItem.url;
-            carouselImg.alt = currentItem.caption;
-        }
         if (carouselCaption) carouselCaption.textContent = currentItem.caption;
         if (carouselCounter) carouselCounter.textContent = `${currentSlideIndex + 1} / ${items.length}`;
 
@@ -449,10 +499,10 @@ document.addEventListener("DOMContentLoaded", () => {
             });
         }
 
-        renderSlide(0);
-
         carouselModal.classList.add("open");
         document.body.style.overflow = "hidden";
+
+        renderSlide(0);
 
         if (typeof gsap !== "undefined") {
             gsap.fromTo(".carousel-box", 

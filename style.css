@@ -2015,11 +2015,19 @@ a {
     padding: 10px;
 }
 
-.carousel-slide-content img {
+.carousel-slide-content > img {
     max-width: 100%;
     max-height: 100%;
     object-fit: contain;
     border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.carousel-ba-comparison {
+    width: 100%;
+    max-width: 680px;
+    height: 100%;
+    border-radius: 10px;
     box-shadow: 0 10px 25px rgba(0,0,0,0.5);
 }
 
