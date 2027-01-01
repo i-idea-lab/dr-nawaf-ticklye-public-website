@@ -50,7 +50,7 @@ Static multi-page website for **Dr Nawaf's Dental Clinic** (Mahim West, Mumbai),
 - **Phone / WhatsApp:** `+91 8108736216`
 - **Email:** `drnawafvazir28@gmail.com`
 - **Working Hours:** Wednesday – Monday: `4:00 PM – 10:00 PM` | Tuesdays: `Closed`
-- **Google Maps:** `https://maps.app.goo.gl/RA8Sdu5gH7FVzo4n6`
+- **Google Maps:** `https://maps.app.goo.gl/tCyEhQ7eMEU74AVA8`
 
 ---
 
