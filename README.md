@@ -66,6 +66,8 @@ Static multi-page website for **Dr Nawaf's Dental Clinic** (Mahim West, Mumbai),
 
 ## Pre-Go-Live Checklist
 
+> **Hold on SEO, AEO & GEO (Sections 2 & 3):** Do not implement until the final production domain is confirmed by the user.
+
 ### 1. Branding & Media Assets
 - [ ] Replace the placeholder Font Awesome tooth logo with the official clinic logo across all 7 HTML pages.
 - [ ] Add the clinic's official Instagram profile URL to the footer Instagram icon (`href="#"`) across all 7 HTML pages.
@@ -77,7 +79,7 @@ Static multi-page website for **Dr Nawaf's Dental Clinic** (Mahim West, Mumbai),
 - [ ] Add Open Graph (`og:*`) and Twitter Card (`twitter:*`) meta tags for clean social/WhatsApp link previews.
 - [ ] Create and add `sitemap.xml` and `robots.txt` at the project root.
 
-### 3. AEO & GEO (Answer Engine & Generative Engine Optimization)
+### 3. AEO & GEO (Wait Until Final Production Domain Is Confirmed)
 - [ ] Add `Dentist` / `MedicalClinic` / `LocalBusiness` JSON-LD Schema.org structured data (address, coordinates/Maps URL, opening hours, phone, services).
 - [ ] Add `FAQPage` JSON-LD Schema.org structured data on `faqs.html`.
 - [ ] Add `Person` / practitioner JSON-LD Schema.org structured data for Dr. Nawaf on `about.html`.
