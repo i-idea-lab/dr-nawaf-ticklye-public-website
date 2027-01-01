@@ -312,12 +312,12 @@ document.addEventListener("DOMContentLoaded", () => {
     // ----------------------------------------------------
     const galleryData = {
         "reception": {
-            title: "Reception & Patient Waiting Lounge",
-            desc: "A clean, calm, and soothing reception designed to reduce dental anxiety.",
+            title: "Warm & Welcoming Clinic Space",
+            desc: "A clean, calm, and comfortable seating environment designed to reduce dental anxiety.",
             images: [
                 {
                     url: "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=80",
-                    caption: "Front Desk & Consultation Check-in"
+                    caption: "Welcoming Clinic Interior & Consultation Space"
                 },
                 {
                     url: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&q=80",
@@ -356,7 +356,7 @@ document.addEventListener("DOMContentLoaded", () => {
             ]
         },
         "sterilization": {
-            title: "Autoclave & Multi-Stage Sterilization",
+            title: "Multi-Stage Sterilization Hub",
             desc: "Hospital-grade sterilization protocols following international hygiene guidelines.",
             images: [
                 {
@@ -378,7 +378,7 @@ document.addEventListener("DOMContentLoaded", () => {
             ]
         },
         "radiography": {
-            title: "Digital Radiography & Diagnostics",
+            title: "Digital Radiography & RVG",
             desc: "Instant high-definition dental X-rays with minimal radiation exposure.",
             images: [
                 {
@@ -422,7 +422,7 @@ document.addEventListener("DOMContentLoaded", () => {
             ]
         },
         "instruments": {
-            title: "Advanced Rotary & Microsurgical Tools",
+            title: "Rotary & Microsurgical Tools",
             desc: "Rotary endodontic motors, apex locators, and ultrasonic instruments.",
             images: [
                 {
