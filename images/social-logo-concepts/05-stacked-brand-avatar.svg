@@ -1,0 +1,17 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <radialGradient id="sheen5" cx="50%" cy="28%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg5)"/>
+  <rect width="1024" height="1024" fill="url(#sheen5)"/>
+  <g transform="translate(512 378) scale(4.45) translate(-56 -56.5)" ><path d="M39.6666 19.25C46.0833 19.25 49.5833 23.9167 56 23.9167C62.4166 23.9167 65.9166 19.25 72.3333 19.25C82.8333 19.25 88.6666 26.8333 88.6666 37.3333C88.6666 47.25 84 53.6667 82.25 63C80.5 71.75 80.5 84.5833 75.25 91C72.9166 93.9167 68.25 93.9167 65.9166 90.4167C63 86.3333 63 78.75 60.6666 72.3333C59.5 68.8333 58.3333 66.5 56 66.5C53.6666 66.5 52.5 68.8333 51.3333 72.3333C49 78.75 49 86.3333 46.0833 90.4167C43.75 93.9167 39.0833 93.9167 36.75 91C31.5 84.5833 31.5 71.75 29.75 63C28 53.6667 23.3333 47.25 23.3333 37.3333C23.3333 26.8333 29.1666 19.25 39.6666 19.25Z" fill="#FFFFFF"/></g>
+  <text x="512" y="665" text-anchor="middle" fill="#FFFFFF" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="94" font-weight="800" letter-spacing="-2">Dr Nawaf's</text>
+  <text x="512" y="735" text-anchor="middle" fill="#E0F2FE" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="10">DENTAL CLINIC</text>
+</svg>
