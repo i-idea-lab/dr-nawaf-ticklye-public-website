@@ -2242,6 +2242,20 @@ a {
     color: #38bdf8;
 }
 
+.footer-wa-link {
+    display: inline-flex;
+    align-items: center;
+    margin-left: 8px;
+    color: #22c55e;
+    font-size: 1.1rem;
+    vertical-align: middle;
+}
+
+.footer-col p a.footer-wa-link:hover {
+    color: #4ade80;
+    transform: translateY(-1px);
+}
+
 .footer-social {
     display: flex;
     gap: 0.75rem;
