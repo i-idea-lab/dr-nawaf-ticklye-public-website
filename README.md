@@ -69,9 +69,10 @@ Static multi-page website for **Dr Nawaf's Dental Clinic** (Mahim West, Mumbai),
 > **Hold on SEO, AEO & GEO (Sections 2 & 3):** Do not implement until the final production domain is confirmed by the user.
 
 ### 1. Branding & Media Assets
-- [ ] Replace the placeholder Font Awesome tooth logo with the official clinic logo across all 7 HTML pages.
+- [x] Official clinic logo finalized (using the Font Awesome tooth emblem across all 7 HTML pages).
+- [x] Downloaded all remaining stock photos locally into `images/stock/` (zero external Unsplash references remain).
 - [ ] Add the clinic's official Instagram profile URL to the footer Instagram icon (`href="#"`) across all 7 HTML pages.
-- [ ] Replace placeholder Unsplash stock photos (including the doctor profile photo on `about.html` and gallery/before-after images) with real clinic photos. *(Note: `Nawaf Profile Pic.jpeg` is in the local folder, untracked in Git.)*
+- [ ] Replace the 4 remaining stock photos in `images/stock/` (`doctor-placeholder.jpg`, `clinic-setup.jpg`, `patient-smile.jpg`, `patient-seating.jpg`) with the owner's real photos once received. *(Note: `Nawaf Profile Pic.jpeg` is in the local folder, untracked in Git.)*
 
 ### 2. Technical SEO (Once Final Production Domain Is Confirmed)
 - [ ] Add unique `<meta name="description">` tags on all 7 HTML pages.

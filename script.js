@@ -316,11 +316,11 @@ document.addEventListener("DOMContentLoaded", () => {
             desc: "A clean, calm, and comfortable seating environment designed to reduce dental anxiety.",
             images: [
                 {
-                    url: "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=80",
+                    url: "images/stock/clinic-setup.jpg",
                     caption: "Welcoming Clinic Interior & Consultation Space"
                 },
                 {
-                    url: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&q=80",
+                    url: "images/stock/patient-seating.jpg",
                     caption: "Comfortable Patient Seating"
                 }
             ]
