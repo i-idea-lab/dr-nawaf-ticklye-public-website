@@ -86,6 +86,9 @@ Static multi-page website for **Dr Nawaf's Dental Clinic** (Mahim West, Mumbai),
 - [x] Add `Person` / practitioner JSON-LD Schema.org structured data for Dr. Nawaf on `about.html`.
 - [x] Add `llms.txt` at the root for AI search crawlers.
 
-### 4. Optional & Launch Verification
+### 4. Domain, HTTPS & Launch Verification
+- [x] Configure Hostinger DNS (`4` GitHub Pages `A` records + `www` `CNAME`) and link `drnawafdentalclinic.com` in GitHub Pages (`CNAME` file added).
+- [ ] Enable **Enforce HTTPS** in GitHub repo **Settings → Pages** once SSL certificate provisioning completes.
+- [ ] Verify `https://drnawafdentalclinic.com` loads over HTTPS (and `www.drnawafdentalclinic.com` redirects cleanly).
+- [ ] Submit `https://drnawafdentalclinic.com/sitemap.xml` to Google Search Console and update the clinic's Google Business Profile website link to `https://drnawafdentalclinic.com/`.
 - [ ] Optional: Add Formspree backend submission alongside WhatsApp, or a floating sticky WhatsApp/Call button across all pages.
-- [ ] Submit `sitemap.xml` to Google Search Console and verify link consistency with the clinic's Google Business Profile.
